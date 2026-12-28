@@ -39,7 +39,7 @@
   - **Bow & Arrows**: Trajectory aiming, charged piercing shots, arrow clashing in mid-air, and physical arrow retrieval from walls and floors.
   - **Instant Weapon Swapping**: Switch between Sword and Bow in a split second at the press of a button.
 - **🃏 Underdog Comeback Drafting**:
-  - Matches are played to **First to 3 Wins**.
+  - Matches are played to **First to 3 Wins** by default (1 to 10, set in the lobby).
   - At the end of every round, the round loser(s) draft 1 power-up from a choice of 3 cards drawn from a pool of **20 Legendary Upgrades** (10 Sword Perks + 10 Bow Perks). Power-ups stack across rounds to create dynamic comeback opportunities!
 - **🏰 15 Unique Tactical Arenas + Random Rotation**:
   - *Royal Courtyard*, *Molten Caverns*, *Celestial Citadel*, *Sunken Ruins*, *Clockwork Spire*, *Neon Cyber-Dojo*, *Frostpeak Summit*, *Haunted Crypt*, *Sky Pirate Galleon*, *Toxic Catacombs*, *Desert Tomb*, *Crystalline Sanctuary*, *Verdant Canopy*, *Stormspire Apex*, and *Astral Void*.
@@ -76,8 +76,8 @@
 | **Drop Through Platform** | **Down + Jump** |
 | **Sword Attack / Release Arrow** | **X** / Square |
 | **Parry / Aim Bow** | **B** / Circle |
-| **Swap Weapon (Sword ⇄ Bow)** | **Y** / Triangle |
-| **Dash** | **LT** / **RT** / Left or Right Bumper |
+| **Swap Weapon (Sword ⇄ Bow)** | **Y** / Triangle / Right Bumper |
+| **Dash** | **LT** / **RT** / Left Bumper |
 | **Pause Menu** | **Start** / Options |
 
 ### Keyboard Controls (Local Multiplayer Splits)
@@ -96,33 +96,33 @@
 
 | Weapon | Power-Up | Effect |
 | :--- | :--- | :--- |
-| **Sword** | **Vampiric Edge** | Slaying an opponent restores 1 missing heart. |
-| **Sword** | **Blade Beam** | Swinging at full health unleashes an energetic crescent blade projectile. |
-| **Sword** | **Titan Cleave** | Sword strikes deal +1 damage, slicing clean through light attacks. |
-| **Sword** | **Shadow Step** | Dash gains complete invulnerability and teleports through players. |
-| **Sword** | **Cyclone Blade** | Spin attacks create a vortex pulling nearby foes into sword range. |
-| **Sword** | **Riposte Master** | Parry window extended by 50% with doubled deflection velocity. |
-| **Sword** | **Thunder Dash** | Dashing through enemies electrocutes and briefly stuns them. |
-| **Sword** | **Executioner** | Attacks against opponents with only 1 heart deal instant lethal damage. |
-| **Sword** | **Shield Breaker** | Sword strikes stagger shielding opponents and disable parrying. |
-| **Sword** | **Berserker Rage** | At 1 heart remaining, move 30% faster and attack at double speed. |
-| **Bow** | **Split Shot** | Fires a volley of 3 arrows in an arc simultaneously. |
-| **Bow** | **Piercing Rail** | Arrows pierce through all enemies, terrain, and shields. |
-| **Bow** | **Homing Seeker** | Arrows subtly curve in mid-air toward the nearest opposing player. |
-| **Bow** | **Bouncing Volley** | Arrows ricochet up to 3 times off platforms and walls before landing. |
-| **Bow** | **Explosive Tip** | Arrows detonate on impact, creating a blast radius that launches opponents. |
-| **Bow** | **Frost Quiver** | Arrows slow hit enemies by 50% and disable their dash for 3 seconds. |
-| **Bow** | **Quick Draw** | Bow charge time reduced by 60% with instant maximum projectile speed. |
-| **Bow** | **Infinity Quiver** | Arrows automatically replenish over time without needing retrieval. |
-| **Bow** | **Poison Barbs** | Arrows inflict corrosive damage over time. |
-| **Bow** | **Overcharge Ballista** | Full-charge shots unleash a massive ballista bolt that knocks back foes. |
+| **Sword** | **Vorpal Dash** | Dashes go further and slice the foes they pass through. |
+| **Sword** | **Sword Beam** | Every sword slash also fires a flying energy wave. |
+| **Sword** | **Aegis Mastery** | Parry window is 60% longer, and reflected arrows fly faster and explode. |
+| **Sword** | **Cyclone Blade** | Sword slashes pull nearby foes toward you. |
+| **Sword** | **Vampiric Edge** | Hitting a foe gives a burst of speed and a 50% chance to restore a lost heart. |
+| **Sword** | **Titan Cleaver** | Longer reach, +1 damage and stronger knockback, and strikes go through parries. |
+| **Sword** | **Blink Strike** | Striking teleports you behind the nearest opponent in range. |
+| **Sword** | **Flame Brand** | Slashes on the ground leave a patch of fire that burns foes. |
+| **Sword** | **Thunder Rapier** | A sword hit calls down a lightning bolt for 1 extra damage. |
+| **Sword** | **Blade Flurry** | Attack cooldown is cut by about half. |
+| **Bow** | **Triple Volley** | Fires 3 arrows at once in a spread. |
+| **Bow** | **Seeker Arrows** | Arrows curve in mid-air toward the nearest opponent. |
+| **Bow** | **Explosive Payload** | Arrows explode on impact with terrain or players. |
+| **Bow** | **Railgun Piercer** | Fully charged arrows ignore gravity and pierce platforms and players. |
+| **Bow** | **Ricochet Trickshot** | Arrows bounce up to 3 times off platforms and walls. |
+| **Bow** | **Frostbite Quiver** | Arrows freeze the players they hit for just over a second. |
+| **Bow** | **Grapple Arrow** | Pulls you to the spot where your arrow lands. |
+| **Bow** | **Skyfall Barrage** | Shooting upward also rains 5 arrows from the sky. |
+| **Bow** | **Infinite Quiver** | You never run out of arrows, and the bow charges faster. |
+| **Bow** | **Split Shrapnel** | Arrows break into 3 shards when they hit a platform or a player. |
 
 ---
 
 ## 🚀 Getting Started
 
 ### Prerequisites
-- [Node.js](https://nodejs.org/) (version 18+ recommended)
+- [Node.js](https://nodejs.org/) (version 22.12+)
 - [npm](https://www.npmjs.com/)
 
 ### Installation
@@ -167,9 +167,11 @@ npm run dist:win
 # Package macOS binaries (.dmg and .zip)
 npm run dist:mac
 
-# Package Linux binaries (.AppImage and .deb)
+# Package the Linux .AppImage
 npm run dist:linux
 ```
+
+The `.deb` on the releases page is built by the release workflow.
 
 ---
 
