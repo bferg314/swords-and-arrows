@@ -52,7 +52,7 @@ export const SWORD_POWERUPS: PowerUpDefinition[] = [
     category: 'sword',
     icon: '🗡️',
     tagline: 'Colossal Reach',
-    description: 'Sword size and reach +70%, deals 2x knockback, and smashes through parries.',
+    description: 'Sword reach +50%, +1 damage, and over 1.5x knockback. Smashes through parries.',
     color: '#f77f00'
   },
   {
@@ -61,7 +61,7 @@ export const SWORD_POWERUPS: PowerUpDefinition[] = [
     category: 'sword',
     icon: '👁️',
     tagline: 'Instant Flash Step',
-    description: 'Striking while dashing or in air teleports you directly behind the nearest opponent.',
+    description: 'Every strike teleports you directly behind the nearest opponent in range.',
     color: '#7209b7'
   },
   {
@@ -145,7 +145,7 @@ export const BOW_POWERUPS: PowerUpDefinition[] = [
     category: 'bow',
     icon: '❄️',
     tagline: 'Glacial Chill',
-    description: 'Arrows freeze opponents in ice blocks and leave slippery frost on platforms.',
+    description: 'Arrows freeze the opponents they hit in ice blocks for just over a second.',
     color: '#a0c4ff'
   },
   {
