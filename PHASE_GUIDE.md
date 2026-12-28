@@ -140,7 +140,7 @@ graph TD
 ### Phase 6: Audio Synthesizer & Visual FX Polish
 - **Objective**: Deliver a sensory experience with juicy feedback, zero external asset dependencies, and procedural audio.
 - **Key Deliverables**:
-  1. **Web Audio Synthesizer** (`AudioEngine.ts`):
+  1. **Web Audio Synthesizer** (`SoundEngine.ts`):
      - Procedurally generated sound effects: Sword swings, clashing parries, arrow whooshes, arrow impacts, explosion booms, card drafts, victory fanfares.
      - Dynamic background music chords/arpeggios tailored to battle intensity.
   2. **Particle & Visual FX System** (`ParticleSystem.ts`):
